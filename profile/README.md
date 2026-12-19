@@ -42,6 +42,7 @@ From lighthearted 2D studio comedy shorts to epic 16:9 anime-OP music videos, ou
 | **🏠 Official Portal** | Violet Evergarden aesthetic + Three.js interactive experience (`繁體中文` / `EN` / `日本語`) | [cyber-pantheon-2026.github.io/homepage](https://cyber-pantheon-2026.github.io/homepage/) |
 | **🎭 Character Archive** | AI Girls, Western, Asia, VTuber, Hololive Inspirations, and Meme Legends | [/characters](https://cyber-pantheon-2026.github.io/homepage/characters) |
 | **🎮 Mini-Games Arcade** | Standalone GitHub Pages mini-games powered by `homepage/games.json` | [/games](https://cyber-pantheon-2026.github.io/homepage/games) |
+| **📖 Original Manga** | In-site tri-lingual manga reader powered by [`cyber-pantheon-2026/manga`](https://github.com/cyber-pantheon-2026/manga) | [/manga](https://cyber-pantheon-2026.github.io/homepage/manga) |
 | **🧩 IDE Plugins** | Published Antigravity / VS Code extensions on Open VSX (`Office v2.4.1`, `Pet v1.3.1`) | [/plugins](https://cyber-pantheon-2026.github.io/homepage/plugins) |
 | **📖 Worldview &amp; Comics** | *The Last Testament* lore, studio manifesto &amp; upcoming manga roadmap | [/about](https://cyber-pantheon-2026.github.io/homepage/about) |
 
