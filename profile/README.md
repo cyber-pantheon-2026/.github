@@ -42,7 +42,15 @@ From lighthearted 2D studio comedy shorts to epic 16:9 anime-OP music videos, ou
 | **🏠 Official Portal** | Violet Evergarden aesthetic + Three.js interactive experience (`繁體中文` / `EN` / `日本語`) | [cyber-pantheon-2026.github.io/homepage](https://cyber-pantheon-2026.github.io/homepage/) |
 | **🎭 Character Archive** | AI Girls, Western, Asia, VTuber, Hololive Inspirations, and Meme Legends | [/characters](https://cyber-pantheon-2026.github.io/homepage/characters) |
 | **🎮 Mini-Games Arcade** | Standalone GitHub Pages mini-games powered by `homepage/games.json` | [/games](https://cyber-pantheon-2026.github.io/homepage/games) |
+| **🧩 IDE Plugins** | Published Antigravity / VS Code extensions on Open VSX (`Office v2.4.1`, `Pet v1.3.1`) | [/plugins](https://cyber-pantheon-2026.github.io/homepage/plugins) |
 | **📖 Worldview &amp; Comics** | *The Last Testament* lore, studio manifesto &amp; upcoming manga roadmap | [/about](https://cyber-pantheon-2026.github.io/homepage/about) |
+
+---
+
+## 🧩 Published Antigravity / VS Code Plugins (Open VSX)
+
+- **Cyber Pantheon Office (`v2.4.1`)** — Cross-platform 2D pixel-art virtual office, live subagent animations, 2-layer token telemetry & Jump-to-Chat: [Open VSX](https://open-vsx.org/extension/cyber-pantheon-2026/cyber-pantheon-office) · [Release v2.4.1](https://github.com/cyber-pantheon-2026/cyber_patheon_plugin/releases/tag/office-v2.4.1) · [Source](https://github.com/cyber-pantheon-2026/cyber_patheon_plugin/tree/main/cyber_pantheon_office)
+- **Cyber Pantheon Pet (`v1.3.1`)** — Interactive anime AI desktop pet & EN / 繁中 / 日本語 voice reader featuring Hajimi (Gemini), Claude-chan & Dragon-chan: [Open VSX](https://open-vsx.org/extension/cyber-pantheon-2026/cyber-pantheon-pet) · [Source](https://github.com/cyber-pantheon-2026/cyber_patheon_plugin/tree/main/cyber_pantheon_pet)
 
 ---
 
