@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://cyber-pantheon-2026.github.io/homepage/images/branding/hero_cover.webp" alt="Cyber Pantheon Observatory" width="840" />
+  <img src="https://raw.githubusercontent.com/cyber-pantheon-2026/.github/main/profile/hero_cover_night_palace.webp" alt="Cyber Pantheon — Celestial Night Palace Ensemble" width="840" />
 
   <h1>✦ Cyber Pantheon // 星界萬神殿・電脳万神殿 ✦</h1>
 
